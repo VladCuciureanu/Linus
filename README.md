@@ -10,7 +10,7 @@ The 3 AM comment finder. Linus walks a Git repository's history and collects eve
 
 The comments are real, apart from three stars: one is from [Quake III](https://github.com/id-Software/Quake-III-Arena/blob/master/code/game/q_math.c), two are from [Stack Overflow's collection](https://stackoverflow.com/questions/184618/what-is-the-best-comment-in-source-code-you-have-ever-encountered). The times are made up.
 
-## Install
+## Start
 
 Needs Node.js 26 or newer, and `git` on your `PATH`.
 

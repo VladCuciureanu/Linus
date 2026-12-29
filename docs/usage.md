@@ -1,6 +1,6 @@
 # Usage
 
-Every option of the `linus` command, its JSON output, and how it recognises a comment. To install it, see the [README](../README.md#install).
+Every option of the `linus` command, its JSON output, and how it recognises a comment. To install it, see the [README](../README.md#start).
 
 ```
 linus [options] [path]
