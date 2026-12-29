@@ -5,8 +5,10 @@
 The 3 AM comment finder. Linus walks a Git repository's history and collects every code comment added between midnight and 4 AM, in the author's local time. They are always unhinged and often prophetic.
 
 <p align="center">
-  <img src="docs/images/late-night-comments.png" width="650" alt="Linus lists three comments from a demo repository, each with its time, author, commit and file. At 3:21 AM: nobody knows why 3. do not make it 4, i tried 4. At 2:38 AM: if you are reading this, the limescale won. At 1:12 AM: the kettle needs a moment. so do i.">
+  <img src="docs/images/late-night-comments.png" width="700" alt="Linus lists three late-night comments, each with its time, author, commit and file. The one from Quake III, at 3:21 AM, is a censored swear word with a question mark.">
 </p>
+
+The comments are real, apart from three stars: one is from [Quake III](https://github.com/id-Software/Quake-III-Arena/blob/master/code/game/q_math.c), two are from [Stack Overflow's collection](https://stackoverflow.com/questions/184618/what-is-the-best-comment-in-source-code-you-have-ever-encountered). The times are made up.
 
 ## Install
 
