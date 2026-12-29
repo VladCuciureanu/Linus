@@ -1,5 +1,7 @@
 # Linus
 
+[![License](https://img.shields.io/github/license/VladCuciureanu/Linus)](LICENSE) [![Node version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FVladCuciureanu%2FLinus%2FHEAD%2Fpackage.json&query=%24.engines.node&label=node&color=339933)](https://nodejs.org)
+
 The 3 AM comment finder. Linus walks a Git repository's history and collects every code comment added between midnight and 4 AM, in the author's local time. They are always unhinged and often prophetic.
 
 <p align="center">
