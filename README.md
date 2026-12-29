@@ -8,7 +8,7 @@ The 3 AM comment finder. Linus walks a Git repository's history and collects eve
   <img src="docs/images/late-night-comments.png" width="700" alt="Linus lists three late-night comments, each with its time, author, commit and file. The one from Quake III, at 3:21 AM, is a censored swear word with a question mark.">
 </p>
 
-The comments are real, apart from three stars: one is from [Quake III](https://github.com/id-Software/Quake-III-Arena/blob/master/code/game/q_math.c), two are from [Stack Overflow's collection](https://stackoverflow.com/questions/184618/what-is-the-best-comment-in-source-code-you-have-ever-encountered). The times are made up.
+The comments are real, apart from three stars: one is from [Quake III](https://github.com/id-Software/Quake-III-Arena/blob/master/code/game/q_math.c), two are from [Stack Overflow's collection](https://stackoverflow.com/questions/184618/what-is-the-best-comment-in-source-code-you-have-ever-encountered). The times, commits and two of the file names are made up.
 
 ## Start
 
